@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Makura — Combat Rogue Guide | WotLK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Share+Tech+Mono&family=Philosopher:ital,wght@0,400;0,700;1,400&family=Metal+Mania&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<header class="hero">
+
+  <div class="hero-bg">
+    <img src="rogue.webp" alt="Combat Rogue" />
+  </div>
+  <div class="hero-rays" aria-hidden="true"></div>
+
+  <p class="hero-eyebrow">World of Warcraft &middot; Wrath of the Lich King &middot; PvE &middot; Warmane</p>
+
+  <h1 class="hero-title">
+    Combat Rogue
+    <span>The Top Kek DPS</span>
+  </h1>
+
+  <div class="hero-divider"></div>
+
+  <p class="hero-subtitle">
+    An in-depth, no-nonsense guide to maximising your damage
+    as a Combat Rogue on Warmane WotLK servers.
+  </p>
+
+  <p class="hero-author">WotLK 3.3.5 &nbsp;&middot;&nbsp; Warmane</p>
+
+  <div class="hero-badge">
+    <span class="dot"></span>
+    <span class="badge-makura">Written by Makura</span>
+  </div>
+
+  <div class="scroll-cue">
+    <span>scroll</span>
+    <svg width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true">
+      <path d="M8 4 L8 20 M2 14 L8 20 L14 14"
+            stroke="#273618" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+</header>
+
+<!-- ══════════════════════════════════════
+     NAV
+══════════════════════════════════════ -->
+<nav>
+  <ul>
+    <a class="nav-brand" href="#">MAKURA</a>
+    <li><a href="#intro">Intro</a></li>
+    <li><a href="#stats">Stats</a></li>
+    <li><a href="#talents">Talents</a></li>
+    <li><a href="#glyphs">Glyphs</a></li>
+    <li><a href="#rotation">Rotation</a></li>
+    <li><a href="#gems">Gems &amp; Enchants</a></li>
+    <li><a href="#bis">BiS Gear</a></li>
+    <li><a href="#tips">Tips</a></li>
+    <li><a href="#macros">Macros</a></li>
+    <li><a href="#discord">Discord</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════════════════════════════════
+     §01 INTRO
+══════════════════════════════════════ -->
+<section id="intro">
+  <div class="container">
+    <p class="section-label">&sect; 01 &mdash; Overview</p>
+    <h2>Introduction</h2>
+
+    <p>Hey there. I&rsquo;m <strong>Makura</strong>, and I have been playing purely Combat Rogue since the day I started in WoW. This guide covers everything I know and everything I do &mdash; so that new rogue players and experienced veterans alike can squeeze every last point of DPS out of the spec.</p>
+
+    <p>Combat Rogue is not a &ldquo;press four buttons and top meters&rdquo; class. The nuance lives in energy management, knowing when to hold combo points, not clipping your bleeds, and understanding how hit rating, armor penetration, and your crit cap all interact. Get those things right and you will be topping every raid parse.</p>
+
+    <div class="note">
+      Please read the entire guide before asking questions &mdash; there&rsquo;s a good chance your question is already answered. Constructive criticism is always welcome.
+    </div>
+
+    <h3>Abbreviations Used in This Guide</h3>
+    <p class="abbrev-list">
+      <span class="tag tag-green">SS</span> Sinister Strike &nbsp;
+      <span class="tag tag-green">SnD</span> Slice and Dice &nbsp;
+      <span class="tag tag-green">Rup</span> Rupture &nbsp;
+      <span class="tag tag-green">Evi</span> Eviscerate &nbsp;
+      <span class="tag tag-green">AR</span> Adrenaline Rush &nbsp;
+      <span class="tag tag-green">BF</span> Blade Flurry &nbsp;
+      <span class="tag tag-green">KS</span> Killing Spree &nbsp;
+      <span class="tag tag-green">TotT</span> Tricks of the Trade &nbsp;
+      <span class="tag tag-green">IP</span> Instant Poison &nbsp;
+      <span class="tag tag-green">DP</span> Deadly Poison &nbsp;
+      <span class="tag tag-green">CP</span> Combo Point &nbsp;
+      <span class="tag tag-green">ArP</span> Armor Penetration &nbsp;
+      <span class="tag tag-green">AoE</span> Area of Effect
+    </p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     §02 STATS
+══════════════════════════════════════ -->
+<section id="stats">
+  <div class="container">
+    <p class="section-label">&sect; 02 &mdash; Stat Priority</p>
+    <h2>Stats &amp; Caps</h2>
+
+    <p>Getting your stat caps right is the single most impactful thing you can do. Missing caps is a DPS loss every single global cooldown.</p>
+
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="label">Hit Rating (Yellow)</div>
+        <div class="value">315</div>
+        <div class="desc">315 hit = 17% total hit. You get 5% from Precision and 3% from Misery / Imp Faerie Fire. The remaining 9% comes from gear.</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">Expertise</div>
+        <div class="value">26</div>
+        <div class="desc">Dodge cap. Never drop below 26 expertise &mdash; being dodged or parried is a catastrophic DPS loss, especially during cooldown windows.</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">Armor Penetration</div>
+        <div class="value">1400</div>
+        <div class="desc">Soft ArP cap via gems/gear. Rupture ignores a percentage of NPC armor, making ArP extraordinarily valuable at high gear levels.</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">Crit (Unbuffed)</div>
+        <div class="value">35%+</div>
+        <div class="desc">Aim for at least 35% unbuffed. Bosses have 4.8% crit suppression &mdash; effective hard cap ~104.8%. Low hit = wasted crit.</div>
+      </div>
+    </div>
+
+    <h3>Stat Priority Order</h3>
+    <ul class="priority-list">
+      <li><div>
+        <div class="item-name">Hit Rating</div>
+        <div class="item-desc">Always and forever above all else. Hit affects your effective crit chance, talent procs, and poison procs. Low hit means high crit is wasted on misses. Reach 315 (9% from gear) before anything else.</div>
+      </div></li>
+      <li><div>
+        <div class="item-name">Expertise (to 26)</div>
+        <div class="item-desc">Being dodged or parried loses the attack entirely. Cap expertise at 26 before worrying about any secondary stats.</div>
+      </div></li>
+      <li><div>
+        <div class="item-name">Armor Penetration</div>
+        <div class="item-desc">Becomes your best scaling stat once you approach the cap. More ArP = more white hits breaking through armor = more poison procs. Exceptional value at BiS levels.</div>
+      </div></li>
+      <li><div>
+        <div class="item-name">Critical Strike Rating</div>
+        <div class="item-desc">Drives Sinister Strike Glyph procs, Prey on the Weak, and finishing move damage. Melee combo-point generators crit for 293%; auto-attacks for 248%. Aim above 35% unbuffed.</div>
+      </div></li>
+      <li><div>
+        <div class="item-name">Agility</div>
+        <div class="item-desc">Provides both attack power and critical strike. Excellent secondary stat, especially on the Crit/Agility build path.</div>
+      </div></li>
+      <li><div>
+        <div class="item-name">Attack Power / Haste</div>
+        <div class="item-desc">Valid early when you lack ArP gear. Haste speeds up white hits and poison procs but provides diminishing returns compared to Hit and ArP per rating point invested.</div>
+      </div></li>
+    </ul>
+
+    <div class="warn">
+      &starf; Having 70% crit but only 8% hit means your crits are pushed into misses. Hit rating is the stat above all other stats &mdash; always cap it first.
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     §03 TALENTS
+══════════════════════════════════════ -->
+<section id="talents">
+  <div class="container">
+    <p class="section-label">&sect; 03 &mdash; Talent Builds</p>
+    <h2>Talent Builds</h2>
+    <p>Two primary paths depending on your gear level and rotation preference. Click any talent tree image to enlarge it.</p>
+
+    <div class="talent-section">
+
+      <div class="talent-block recommended">
+        <div class="talent-header">
+          <div class="talent-title">Low Rupture Build</div>
+          <span class="tag tag-green">Recommended</span>
+          <span class="tag tag-green">All Gear Levels</span>
+        </div>
+        <div class="talent-content">
+          <div class="talent-text">
+            <p>Take the Rupture talent and Rupture Glyph. This is the go-to build at all gear levels. Rupture provides reliable, sustained damage that does not depend on RNG crits the way Eviscerate does.</p>
+            <p>With a Feral Druid&rsquo;s Mangle in your raid, Rupture can exceed <strong>30,000 damage ticks</strong> versus Eviscerate&rsquo;s variance.</p>
+            <p><strong>Key talents to max:</strong> Hack and Slash, Savage Combat, Prey on the Weak, Weapon Expertise, Precision (5/5), Aggression, Adrenaline Rush, Killing Spree, Blade Flurry.</p>
+          </div>
+          <div class="talent-image-wrap">
+            <img class="zoomable" src="https://i.imgur.com/uEjiC7H.png" alt="Low Rupture Build Talent Tree" loading="lazy" />
+            <p class="click-hint">&#x1F50D; click to enlarge</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="talent-block arp-only">
+        <div class="talent-header">
+          <div class="talent-title">Full Eviscerate Build</div>
+          <span class="tag tag-olive">ArP-Capped Only</span>
+          <span class="tag tag-dim">Near-BiS Gear</span>
+        </div>
+        <div class="talent-content">
+          <div class="talent-text">
+            <p>Only viable once you are at or near <strong>1400 ArP cap</strong> AND above <strong>60% crit unbuffed</strong>. Below those thresholds, Rupture wins every time.</p>
+            <p>Replace Rupture Glyph with Eviscerate Glyph and retake talents accordingly. Only consider this when running near-BiS gear.</p>
+          </div>
+          <div class="talent-image-wrap">
+            <img class="zoomable" src="https://i.imgur.com/y5Fvo4r.png" alt="Full Eviscerate Build Talent Tree" loading="lazy" />
+            <p class="click-hint">&#x1F50D; click to enlarge</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="note">
+      <strong>Hack &amp; Slash</strong> &mdash; this talent works correctly on Warmane. What you&rsquo;ll see in the combat log may differ from how Recount tracks it, but the proc and the extra attack both fire.
+    </div>
+
+    <h3>Weapon Choice</h3>
+    <p>Swords and axes are your best weapon types, benefiting directly from Hack and Slash. Always prioritise your Main Hand upgrade first &mdash; a slow, high-damage MH (1.50&ndash;1.60 speed) is ideal.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     §04 GLYPHS
+══════════════════════════════════════ -->
+<section id="glyphs">
+  <div class="container">
+    <p class="section-label">&sect; 04 &mdash; Glyphs</p>
+    <h2>Glyphs</h2>
+    <h3>Major Glyphs</h3>
+    <table>
+      <thead><tr><th>Glyph</th><th>Priority</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Sinister Strike</td><td><span class="tag tag-green">Core &mdash; Always</span></td><td>Chance to award an extra combo point on hit. Irreplaceable. Do not swap this out for anything.</td></tr>
+        <tr><td>Killing Spree</td><td><span class="tag tag-green">Core &mdash; Always</span></td><td>Situational safety improvement on a powerful cooldown. Always run this.</td></tr>
+        <tr><td>Rupture</td><td><span class="tag tag-green">Standard</span></td><td>Extends Rupture duration, drastically reducing the times you need to refresh it. Mandatory in the Low Rupture rotation.</td></tr>
+        <tr><td>Tricks of the Trade</td><td><span class="tag tag-dim">Situational</span></td><td>Replace Rupture Glyph only if you can reliably trade TotT every cooldown with a dedicated rogue partner.</td></tr>
+      </tbody>
+    </table>
+    <div class="note">Minor Glyphs &mdash; take whatever you like. They do not meaningfully affect DPS. Glyph of Vanish is popular for quality-of-life.</div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     §05 ROTATION
+══════════════════════════════════════ -->
+<section id="rotation">
+  <div class="container">
+    <p class="section-label">&sect; 05 &mdash; Rotation &amp; Priority</p>
+    <h2>Rotation</h2>
+    <p>Rogue rotation is not a simple fixed sequence. Energy regeneration from talents and combo point generation from glyphs make it genuinely dynamic. Track your buffs, react to them &mdash; never clip your bleeds.</p>
+
+    <h3>Low Rupture Rotation (Recommended)</h3>
+    <div class="rotation-flow">
+      <span class="rot-step urgent">SnD check</span>
+      <span class="rot-arrow">&rarr;</span>
+      <span class="rot-step urgent">Rupture check</span>
+      <span class="rot-arrow">&rarr;</span>
+      <span class="rot-step primary">Sinister Strike</span>
+      <span class="rot-arrow">&rarr;</span>
+      <span class="rot-step">Build 4&ndash;5 CPs</span>
+      <span class="rot-arrow">&rarr;</span>
+      <span class="rot-step primary">Refresh SnD / Rup</span>
+      <span class="rot-arrow">&rarr;</span>
+      <span class="rot-step">Eviscerate (overflow)</span>
+    </div>
+    <div class="warn">&starf; <strong>Never clip Rupture.</strong> Clipping SnD is slightly less punishing &mdash; a 3-second clip is acceptable &mdash; but always aim to refresh just before expiry.</div>
+
+    <h3>Full Eviscerate Rotation (ArP-capped)</h3>
+    <div class="rotation-flow">
+      <span class="rot-step urgent">SnD check</span>
+      <span class="rot-arrow">&rarr;</span>
+      <span class="rot-step primary">Sinister Strike</span>
+      <span class="rot-arrow">&rarr;</span>
+      <span class="rot-step">5 CPs</span>
+      <span class="rot-arrow">&rarr;</span>
+      <span class="rot-step primary">Eviscerate</span>
+    </div>
+
+    <h3>Cooldown Usage</h3>
+    <div class="cards">
+      <div class="card"><div class="card-title">Adrenaline Rush</div><div class="card-body">Your primary DPS cooldown. During AR, energy floods in &mdash; ideal time to dump Eviscerate even in a Rupture rotation. Pop on boss pull alongside trinkets.</div></div>
+      <div class="card"><div class="card-title">Killing Spree</div><div class="card-body">High burst but locks your position. Use only when the boss is stationary. Never during movement-sensitive phases or active tank swaps.</div></div>
+      <div class="card"><div class="card-title">Blade Flurry</div><div class="card-body">Use on cooldown single-target. On AoE it pairs excellently with Killing Spree or Fan of Knives to cleave onto adds.</div></div>
+      <div class="card"><div class="card-title">Tricks of the Trade</div><div class="card-body">Trade with your rogue partner on every cooldown. Glyphed TotT gives both you and your partner a 5% damage boost per trade cycle.</div></div>
+    </div>
+
+    <div class="note">Exception: if you have a Feral Druid and are running near-BiS with an ArP-capped build, the &ldquo;Low Rupture&rdquo; variant (maintaining one Rupture while Eviscerate is the primary finisher) may edge out full Rupture on some fight profiles.</div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     §06 GEMS & ENCHANTS
+══════════════════════════════════════ -->
+<section id="gems">
+  <div class="container">
+    <p class="section-label">&sect; 06 &mdash; Gemming &amp; Enchants</p>
+    <h2>Gems &amp; Enchants</h2>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-title">ArP Gem Build <span class="tag tag-green">End-game</span></div>
+        <div class="card-body">Stack Armor Penetration gems once you approach the cap passively (~1000+ natural ArP). Red sockets: Fractured Cardinal Ruby. Meta: Relentless Earthsiege Diamond.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Agility / Crit Build <span class="tag tag-dim">Early gear</span></div>
+        <div class="card-body">Stack Agility in early tiers. Agility provides both AP and crit. Red sockets: Delicate Cardinal Ruby. Meta: Relentless Earthsiege Diamond.</div>
+      </div>
+    </div>
+
+    <div class="warn">&starf; Never gem Expertise in red slots &mdash; use gear with native expertise instead.</div>
+
+    <h3>Enchants</h3>
+    <table>
+      <thead><tr><th>Slot</th><th>Enchant</th></tr></thead>
+      <tbody>
+        <tr><td>Head</td>      <td><a class="wow-item" data-item-id="50367" href="https://wotlk.cavernoftime.com/item=50367" target="_blank" rel="noopener">Arcanum of Torment</a></td></tr>
+        <tr><td>Shoulders</td> <td><a class="wow-item" data-item-id="44957" href="https://wotlk.cavernoftime.com/item=44957" target="_blank" rel="noopener">Greater Inscription of the Axe</a></td></tr>
+        <tr><td>Back</td>      <td><a class="wow-item" data-item-id="44457" href="https://wotlk.cavernoftime.com/item=44457" target="_blank" rel="noopener">Enchant Cloak &mdash; Major Agility</a></td></tr>
+        <tr><td>Chest</td>     <td><a class="wow-item" data-item-id="44465" href="https://wotlk.cavernoftime.com/item=44465" target="_blank" rel="noopener">Enchant Chest &mdash; Powerful Stats (+10 All Stats)</a></td></tr>
+        <tr><td>Gloves</td>    <td><a class="wow-item" data-item-id="44458" href="https://wotlk.cavernoftime.com/item=44458" target="_blank" rel="noopener">Enchant Gloves &mdash; Crusher (+44 AP)</a></td></tr>
+        <tr><td>Legs</td>      <td><a class="wow-item" data-item-id="38374" href="https://wotlk.cavernoftime.com/item=38374" target="_blank" rel="noopener">Icescale Leg Armour</a></td></tr>
+        <tr><td>Boots</td>     <td><a class="wow-item" data-item-id="38986" href="https://wotlk.cavernoftime.com/item=38986" target="_blank" rel="noopener">Enchant Boots &mdash; Icewalker</a></td></tr>
+        <tr><td>Main Hand</td> <td><a class="wow-item" data-item-id="44493" href="https://wotlk.cavernoftime.com/item=44493" target="_blank" rel="noopener">Enchant Weapon &mdash; Berserking</a></td></tr>
+        <tr><td>Off Hand</td>  <td><a class="wow-item" data-item-id="44493" href="https://wotlk.cavernoftime.com/item=44493" target="_blank" rel="noopener">Enchant Weapon &mdash; Berserking</a></td></tr>
+      </tbody>
+    </table>
+    <div class="note">Double Mongoose on both weapons is an alternative below the crit cap. Berserking generally wins at higher gear levels.</div>
+
+    <h3>Professions</h3>
+    <p><strong>Engineering</strong> (Hyperspeed Accelerators haste burst), <strong>Blacksmithing</strong> (extra gem sockets), and <strong>Jewelcrafting</strong> (Dragoneye gems) are the strongest DPS professions for Combat Rogue in WotLK.</p>
+
+    <h3>Consumables</h3>
+    <table>
+      <thead><tr><th>Type</th><th>Item</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Flask</td>        <td><a class="wow-item" data-item-id="46376" href="https://wotlk.cavernoftime.com/item=46376" target="_blank" rel="noopener">Flask of Endless Rage</a></td><td>Best flask for sustained DPS. Use in all progression content.</td></tr>
+        <tr><td>Food</td>         <td><a class="wow-item" data-item-id="42999" href="https://wotlk.cavernoftime.com/item=42999" target="_blank" rel="noopener">Blackened Dragonfin</a></td><td>+40 Agility. Use unless at exact ArP cap threshold.</td></tr>
+        <tr><td>Food &mdash; avoid</td> <td><a class="wow-item" data-item-id="43015" href="https://wotlk.cavernoftime.com/item=43015" target="_blank" rel="noopener">Fish Feast</a></td><td>80 AP is much weaker than 40 Agility. Avoid if you can bring your own food.</td></tr>
+        <tr><td>Potion</td>       <td><a class="wow-item" data-item-id="40211" href="https://wotlk.cavernoftime.com/item=40211" target="_blank" rel="noopener">Potion of Speed</a></td><td>Pop twice per boss fight &mdash; pre-pull and during peak cooldown window.</td></tr>
+        <tr><td>Elixirs</td>      <td><a class="wow-item" data-item-id="44329" href="https://wotlk.cavernoftime.com/item=44329" target="_blank" rel="noopener">Elixir of Expertise</a> + <a class="wow-item" data-item-id="44330" href="https://wotlk.cavernoftime.com/item=44330" target="_blank" rel="noopener">Elixir of Deadly Strikes</a></td><td>Viable alternative to flask. Non-progression only.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     §07 BIS GEAR  (Phase 5 / ICC 25H)
+     Source: Icy-Veins + wotlk.cavernoftime.com
+══════════════════════════════════════ -->
+<section id="bis">
+  <div class="container">
+    <p class="section-label">&sect; 07 &mdash; Best in Slot</p>
+    <h2>Best in Slot &mdash; Phase 5 (ICC 25 Heroic)</h2>
+
+    <p>Full Phase 5 / ICC 25H BiS list for Combat Rogue. The <strong>Sanctified Shadowblade 4-piece</strong> set bonus is your top priority before optimising other slots. Hover any item to see full stats &mdash; click to open on wotlk.cavernoftime.com.</p>
+
+    <div class="set-bonus-box">
+      <div class="set-bonus-name">Sanctified Shadowblade's Battlegear &mdash; Set Bonuses</div>
+      <div><span class="set-n">2-piece:</span> Increases the duration of Slice and Dice by 6 sec.</div>
+      <div><span class="set-n">4-piece:</span> Your Slice and Dice ability also grants 12 energy when activated. <em>Get this before optimising any other slot.</em></div>
+    </div>
+
+    <h3>Armor &amp; Accessories</h3>
+    <table class="bis-table">
+      <thead><tr><th>Slot</th><th>Item</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr class="bis-row"><td class="slot-col">Head</td>
+          <td><a class="wow-item" data-item-id="51252" href="https://wotlk.cavernoftime.com/item=51252" target="_blank" rel="noopener">Sanctified Shadowblade Helmet</a><span class="tier-tag">T10</span></td>
+          <td class="src-col">ICC 25H token — 95 Emblems</td></tr>
+        <tr class="bis-row"><td class="slot-col">Neck</td>
+          <td><a class="wow-item" data-item-id="50633" href="https://wotlk.cavernoftime.com/item=50633" target="_blank" rel="noopener">Sindragosa's Cruel Claw</a></td>
+          <td class="src-col">Sindragosa 25H</td></tr>
+        <tr class="bis-row"><td class="slot-col">Shoulders</td>
+          <td><a class="wow-item" data-item-id="51254" href="https://wotlk.cavernoftime.com/item=51254" target="_blank" rel="noopener">Sanctified Shadowblade Pauldrons</a><span class="tier-tag">T10</span></td>
+          <td class="src-col">ICC 25H token — 60 Emblems</td></tr>
+        <tr class="bis-row"><td class="slot-col">Back</td>
+          <td><a class="wow-item" data-item-id="47545" href="https://wotlk.cavernoftime.com/item=47545" target="_blank" rel="noopener">Vereesa's Dexterity</a></td>
+          <td class="src-col">ToC 25H Tribute Chest</td></tr>
+        <tr class="bis-row"><td class="slot-col">Chest</td>
+          <td><a class="wow-item" data-item-id="50656" href="https://wotlk.cavernoftime.com/item=50656" target="_blank" rel="noopener">Ikfirus's Sack of Wonder</a></td>
+          <td class="src-col">ICC 25H Trash (BoE)</td></tr>
+        <tr class="bis-row"><td class="slot-col">Wrist</td>
+          <td><a class="wow-item" data-item-id="50670" href="https://wotlk.cavernoftime.com/item=50670" target="_blank" rel="noopener">Toskk's Maximized Wristguards</a></td>
+          <td class="src-col">Saurfang 25H</td></tr>
+        <tr class="bis-row"><td class="slot-col">Hands</td>
+          <td><a class="wow-item" data-item-id="50675" href="https://wotlk.cavernoftime.com/item=50675" target="_blank" rel="noopener">Aldriana's Gloves of Secrecy</a></td>
+          <td class="src-col">Rotface 25H</td></tr>
+        <tr class="bis-row"><td class="slot-col">Waist</td>
+          <td><a class="wow-item" data-item-id="50707" href="https://wotlk.cavernoftime.com/item=50707" target="_blank" rel="noopener">Astrylian's Sutured Cinch</a></td>
+          <td class="src-col">Prof. Putricide 25H</td></tr>
+        <tr class="bis-row"><td class="slot-col">Legs</td>
+          <td><a class="wow-item" data-item-id="50697" href="https://wotlk.cavernoftime.com/item=50697" target="_blank" rel="noopener">Gangrenous Leggings</a></td>
+          <td class="src-col">Festergut 25H</td></tr>
+        <tr class="bis-row"><td class="slot-col">Feet</td>
+          <td><a class="wow-item" data-item-id="50607" href="https://wotlk.cavernoftime.com/item=50607" target="_blank" rel="noopener">Frostbitten Fur Boots</a></td>
+          <td class="src-col">Lord Marrowgar 25H</td></tr>
+        <tr class="bis-row"><td class="slot-col">Ring 1</td>
+          <td><a class="wow-item" data-item-id="50402" href="https://wotlk.cavernoftime.com/item=50402" target="_blank" rel="noopener">Ashen Band of Endless Vengeance</a></td>
+          <td class="src-col">Ashen Verdict — Exalted</td></tr>
+        <tr class="bis-row"><td class="slot-col">Ring 2</td>
+          <td><a class="wow-item" data-item-id="54576" href="https://wotlk.cavernoftime.com/item=54576" target="_blank" rel="noopener">Signet of Twilight</a></td>
+          <td class="src-col">Halion — Ruby Sanctum 25H</td></tr>
+        <tr class="bis-row"><td class="slot-col">Trinket 1</td>
+          <td><a class="wow-item" data-item-id="50363" href="https://wotlk.cavernoftime.com/item=50363" target="_blank" rel="noopener">Deathbringer's Will</a></td>
+          <td class="src-col">Saurfang 25H</td></tr>
+        <tr class="bis-row"><td class="slot-col">Trinket 2</td>
+          <td><a class="wow-item" data-item-id="54590" href="https://wotlk.cavernoftime.com/item=54590" target="_blank" rel="noopener">Sharpened Twilight Scale</a></td>
+          <td class="src-col">Halion — Ruby Sanctum 25H</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Weapons</h3>
+    <table class="bis-table">
+      <thead><tr><th>Slot</th><th>Item</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr class="bis-row"><td class="slot-col">Main Hand</td>
+          <td><a class="wow-item" data-item-id="50737" href="https://wotlk.cavernoftime.com/item=50737" target="_blank" rel="noopener">Havoc's Call, Blade of Lordaeron Kings</a></td>
+          <td class="src-col">The Lich King 25H</td></tr>
+        <tr class="bis-row"><td class="slot-col">Off Hand</td>
+          <td><a class="wow-item" data-item-id="50654" href="https://wotlk.cavernoftime.com/item=50654" target="_blank" rel="noopener">Scourgeborne Waraxe</a></td>
+          <td class="src-col">Gunship Battle 25H</td></tr>
+        <tr class="bis-row"><td class="slot-col">Ranged</td>
+          <td><a class="wow-item" data-item-id="50733" href="https://wotlk.cavernoftime.com/item=50733" target="_blank" rel="noopener">Fal'inrush, Defender of Quel'thalas</a></td>
+          <td class="src-col">The Lich King 25H</td></tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      Havoc's Call is obtained from The Lich King 25H and is extremely rare. Any slow (1.50&ndash;1.60 speed) high-damage sword or axe from ICC is a valid Main Hand until you obtain it. Always prioritise a slow MH over a fast one.
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     §08 TIPS
+══════════════════════════════════════ -->
+<section id="tips">
+  <div class="container">
+    <p class="section-label">&sect; 08 &mdash; Advanced Tips</p>
+    <h2>Advanced Tips &amp; Energy Management</h2>
+
+    <h3>Energy Pooling on Trinket Procs</h3>
+    <p>Keep your energy close to 80% in the seconds <em>before</em> your trinket procs (STS, DBW, any AP-boost trinket), then dump everything into SS and finishers during the proc window. You lose nothing by holding &mdash; you only gain.</p>
+    <div class="note">Same principle applies to Tricks of the Trade &mdash; save a small energy buffer right before you send TotT to immediately unload into the 5% damage window.</div>
+
+    <h3>Do Not Spam Abilities 24/7</h3>
+    <p>Always being at 0 energy means bleeding DPS constantly. A rogue who holds energy intelligently and dumps it into the right windows will always outperform one who mashes every GCD regardless of proc state.</p>
+
+    <h3>Understanding the Crit Cap</h3>
+    <p>Boss crit suppression is 4.8%, so the true hard cap is ~104.8%. <em>You need hit to make your crit matter.</em></p>
+    <div class="macro-label">Crit Cap Calculator Macro</div>
+    <div class="macro-box">/script DEFAULT_CHAT_FRAME:AddMessage("White Crit Cap: "..(0.808-(math.max(136-GetCombatRating(24),0))*0.000305-(722-GetCombatRating(6))*0.000305)*100)</div>
+
+    <h3>Expose Armor vs. Sunder Armor</h3>
+    <p>If a Warrior or another source is already applying the full armor debuff, <strong>never override it with Expose Armor</strong>. Overriding a 5-stack Sunder Armor is a raid DPS loss.</p>
+
+    <h3>Rupture and Multiple Rogues</h3>
+    <p>Multiple Ruptures from different rogues can exist on the same target simultaneously &mdash; they do not override each other. There is no conflict.</p>
+
+    <h3>Poisons</h3>
+    <p>Main Hand: <strong>Instant Poison</strong>. Off Hand: <strong>Deadly Poison</strong>. Stick to this for all raid boss fights. Never let your poisons fall off.</p>
+
+    <h3>DBW Trinket &mdash; How It Works</h3>
+    <p>Deathbringer&rsquo;s Will procs 3 random stats for 30 sec with a 105-sec ICD. Rogue procs: <em>Agility of the Vrykul</em> (+700 Agi), <em>Speed of the Vrykul</em> (+700 Haste), <em>Power of the Taunka</em> (+1400 AP). Use the proc window aggressively regardless of which fires.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     §09 MACROS
+══════════════════════════════════════ -->
+<section id="macros">
+  <div class="container">
+    <p class="section-label">&sect; 09 &mdash; Useful Macros</p>
+    <h2>Macros</h2>
+
+    <h3>Tricks of the Trade &mdash; Cancel Aura Swap</h3>
+    <div class="macro-label">TotT Swap Macro</div>
+    <div class="macro-box">#showtooltip Tricks of the Trade
+/cancelaura Tricks of the Trade
+/cast [@focus,exists,nodead] Tricks of the Trade; Tricks of the Trade</div>
+
+    <h3>Cooldown Stack Macro</h3>
+    <div class="macro-label">Burst Macro</div>
+    <div class="macro-box">#showtooltip Adrenaline Rush
+/cast Adrenaline Rush
+/cast Blade Flurry
+/use 13
+/use 14</div>
+
+    <h3>Killing Spree Safety</h3>
+    <div class="macro-label">Safe Killing Spree</div>
+    <div class="macro-box">#showtooltip Killing Spree
+/cast [mod:shift] Killing Spree</div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     DISCORD
+══════════════════════════════════════ -->
+<section id="discord">
+  <div class="container">
+    <div class="discord-section">
+      <p class="section-label" style="text-align:center">Questions? Feedback?</p>
+      <h2 style="text-align:center; margin-bottom:0.75rem">Find Me on Discord</h2>
+      <p style="color:#A0C888; max-width:480px; margin:0 auto">
+        I&rsquo;m most active on Discord. If you have a question not answered in this guide, that&rsquo;s where to find me. Read the guide fully first &mdash; repeated questions tend not to get answers.
+      </p>
+      <a class="discord-btn" href="https://discord.gg/2EVNpPN8YX" target="_blank" rel="noopener noreferrer">
+        <svg width="22" height="16" viewBox="0 0 22 16" fill="none" aria-hidden="true">
+          <path d="M18.59 1.33A18.08 18.08 0 0 0 14.07 0c-.19.34-.4.8-.55 1.16a16.7 16.7 0 0 0-5.04 0A11.84 11.84 0 0 0 7.93 0 18.15 18.15 0 0 0 3.4 1.34C.49 5.67-.3 9.9.1 14.07a18.26 18.26 0 0 0 5.58 2.83c.45-.61.85-1.26 1.2-1.94a11.9 11.9 0 0 1-1.89-.91c.16-.12.31-.24.46-.36a13.02 13.02 0 0 0 11.1 0c.15.13.3.25.46.36-.6.36-1.24.66-1.9.91.35.69.75 1.33 1.2 1.95A18.2 18.2 0 0 0 21.9 14.1C22.37 9.28 21.1 5.09 18.59 1.33ZM7.35 11.56c-1.09 0-1.98-1-1.98-2.23 0-1.23.87-2.24 1.98-2.24 1.11 0 2 1 1.98 2.24 0 1.23-.87 2.23-1.98 2.23Zm7.3 0c-1.09 0-1.98-1-1.98-2.23 0-1.23.87-2.24 1.98-2.24 1.11 0 2 1 1.98 2.24 0 1.23-.87 2.23-1.98 2.23Z" fill="white"/>
+        </svg>
+        Join the Discord
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <p>MAKURA &mdash; <span>Combat Rogue Guide</span> &mdash; WotLK &middot; Warmane</p>
+  </div>
+
+  <!--
+       A single pixel — rainbow cycling — lives in the very
+       bottom-right corner. No label. No hint. Just there.
+  -->
+  <a class="easter-egg"
+     href="https://raktapyas.github.io/portfilo/"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-hidden="true"
+     tabindex="-1"
+     title=""></a>
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lightbox-overlay" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Image preview">
+  <span id="lightbox-close" class="lightbox-close" role="button" tabindex="0">&times; close</span>
+  <img id="lightbox-img" src="" alt="" />
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
