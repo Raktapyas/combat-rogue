@@ -136,17 +136,6 @@ PHILOSOPHY:
 "Execution > Theory"
 ```
 
----
-
-## 🔮 EXPANSION ROADMAP
-
-```diff
-+ Multi-class system expansion
-+ Dynamic build generator
-+ Backend + API layer
-+ Admin control interface
-+ WebGL shader-based UI evolution
-```
 
 ---
 
